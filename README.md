@@ -1,7 +1,3 @@
-# One-Line Recipe for the Perfect Grilled Cheese
+# Parmesan-Mayo Lid Melt
 
-One cookable sentence (196 chars + newline, limit 200): bread, cheese
-blend, mayo crust, low-and-slow timing, lid trick. Written by `main.py`
-(Python stdlib only) to `$OUTPUT_PATH` or `/output/entry.txt`.
-
-Run: `python3 main.py`
+One-line entry. Run `python3 main.py`; it writes the line to `/output/entry.txt` (fallback `./entry.txt`).
